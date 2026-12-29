@@ -3,11 +3,6 @@
 <!-- Header -->
 ![Daniel Fernández Villanueva Banner](banner.png)
 
-# Daniel Fernández Villanueva
-
-**Geospatial Data Engineer · Forestry Domain Expert (UPM)**  
-*Bridging Forestry & Earth Science with Scalable Solutions.*
-
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-DFV.field-1F6F50?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-dfv.nemoralis.dev/)
